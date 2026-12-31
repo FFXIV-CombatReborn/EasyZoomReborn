@@ -10,10 +10,10 @@ jobs:
     runs-on: windows-latest
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
 
     - name: Setup .NET
-      uses: actions/setup-dotnet@v5
+      uses: actions/setup-dotnet@v6
       with:
         dotnet-version: 10.0.x
 
@@ -35,7 +35,7 @@ jobs:
       run: dotnet build --no-restore -c Release EasyZoomReborn.csproj -p:AssemblyVersion=${{ env.tag }} -p:FileVersion=${{ env.tag }} -p:InformationalVersion=${{ env.tag }} --output .\build
 
     - name: Zip Plugin
-      run: Compress-Archive -Path .\build\* -DestinationPath .\build\EasyZoomReborn.zip
+      run: Copy-Item .\build\EasyZoomReborn\latest.zip .\build\EasyZoomReborn.zip
 
     - name: Publish Plugin
       uses: softprops/action-gh-release@v3
