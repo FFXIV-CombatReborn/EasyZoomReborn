@@ -3,7 +3,7 @@
   "Name": "EasyZoom Reborn",
   "InternalName": "EasyZoomReborn",
   "RepoUrl": "https://github.com/FFXIV-CombatReborn/EasyZoomReborn",
-  "Description": "Easy zoom distance unlock and fov control. /ez opens the EasyZoomReborn configuration window.",
+  "Description": "Zoom out farther than the game normally allows and change your field of view. You can also move the camera off center, switch camera settings automatically with presets and use a free cam. Type /ez to open the settings.",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 15,
   "TestingDalamudApiLevel": 15,
@@ -20,6 +20,6 @@
   "LoadPriority": 0,
   "IsTestingExclusive": false,
   "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/EZR_Icon.png",
-  "Punchline": "Easy zoom distance unlock and fov control. /ez opens the EasyZoomReborn configuration window.",
+  "Punchline": "Zoom out farther than the game allows, change your field of view and fly the camera freely.",
   "AcceptsFeedback": true
 }
